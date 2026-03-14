@@ -41,6 +41,7 @@ $courses = getCourses();
         <?php
         }
         ?>
+        
     </main>
 
     <?php
